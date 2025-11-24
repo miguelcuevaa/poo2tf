@@ -1,0 +1,731 @@
+=== REPORTE DE CITAS ===
+
+ID Cita: 1
+Especialidad: 
+Paciente: 
+Medico ID: 1
+Sala ID: 1
+Fecha: 2023-11-01
+Estado: Completada
+Motivo: Chequeo cardiaco
+-----------------------------
+ID Cita: 2
+Especialidad: 
+Paciente: 
+Medico ID: 2
+Sala ID: 2
+Fecha: 2023-11-02
+Estado: Programada
+Motivo: Control pediatrico
+-----------------------------
+ID Cita: 3
+Especialidad: 
+Paciente: 
+Medico ID: 3
+Sala ID: 3
+Fecha: 2023-11-03
+Estado: Completada
+Motivo: Dolor de cabeza
+-----------------------------
+ID Cita: 4
+Especialidad: 
+Paciente: 
+Medico ID: 4
+Sala ID: 4
+Fecha: 2023-11-04
+Estado: Cancelada
+Motivo: Consulta ginecologica
+-----------------------------
+ID Cita: 5
+Especialidad: 
+Paciente: 
+Medico ID: 5
+Sala ID: 5
+Fecha: 2023-11-05
+Estado: Completada
+Motivo: Lesion de rodilla
+-----------------------------
+ID Cita: 6
+Especialidad: 
+Paciente: 
+Medico ID: 6
+Sala ID: 6
+Fecha: 2023-11-06
+Estado: Programada
+Motivo: Examen de piel
+-----------------------------
+ID Cita: 7
+Especialidad: 
+Paciente: 
+Medico ID: 7
+Sala ID: 7
+Fecha: 2023-11-07
+Estado: Completada
+Motivo: Revision ocular
+-----------------------------
+ID Cita: 8
+Especialidad: 
+Paciente: 
+Medico ID: 8
+Sala ID: 8
+Fecha: 2023-11-08
+Estado: Programada
+Motivo: Problemas de oido
+-----------------------------
+ID Cita: 9
+Especialidad: 
+Paciente: 
+Medico ID: 9
+Sala ID: 9
+Fecha: 2023-11-09
+Estado: Completada
+Motivo: Chequeo urologico
+-----------------------------
+ID Cita: 10
+Especialidad: 
+Paciente: 
+Medico ID: 10
+Sala ID: 10
+Fecha: 2023-11-10
+Estado: Programada
+Motivo: Consulta psiquiatrica
+-----------------------------
+ID Cita: 11
+Especialidad: 
+Paciente: 
+Medico ID: 11
+Sala ID: 11
+Fecha: 2023-11-11
+Estado: Completada
+Motivo: Evaluacion oncologica
+-----------------------------
+ID Cita: 12
+Especialidad: 
+Paciente: 
+Medico ID: 12
+Sala ID: 12
+Fecha: 2023-11-12
+Estado: Programada
+Motivo: Control de diabetes
+-----------------------------
+ID Cita: 13
+Especialidad: 
+Paciente: 
+Medico ID: 13
+Sala ID: 13
+Fecha: 2023-11-13
+Estado: Cancelada
+Motivo: Problemas digestivos
+-----------------------------
+ID Cita: 14
+Especialidad: 
+Paciente: 
+Medico ID: 14
+Sala ID: 14
+Fecha: 2023-11-14
+Estado: Completada
+Motivo: Chequeo renal
+-----------------------------
+ID Cita: 15
+Especialidad: 
+Paciente: 
+Medico ID: 15
+Sala ID: 15
+Fecha: 2023-11-15
+Estado: Programada
+Motivo: Dolor articular
+-----------------------------
+ID Cita: 16
+Especialidad: 
+Paciente: 
+Medico ID: 16
+Sala ID: 16
+Fecha: 2023-11-16
+Estado: Completada
+Motivo: Analisis de sangre
+-----------------------------
+ID Cita: 17
+Especialidad: 
+Paciente: 
+Medico ID: 17
+Sala ID: 17
+Fecha: 2023-11-17
+Estado: Programada
+Motivo: Infeccion respiratoria
+-----------------------------
+ID Cita: 18
+Especialidad: 
+Paciente: 
+Medico ID: 18
+Sala ID: 18
+Fecha: 2023-11-18
+Estado: Completada
+Motivo: Evaluacion alergica
+-----------------------------
+ID Cita: 19
+Especialidad: 
+Paciente: 
+Medico ID: 19
+Sala ID: 19
+Fecha: 2023-11-19
+Estado: Cancelada
+Motivo: Problemas respiratorios
+-----------------------------
+ID Cita: 20
+Especialidad: 
+Paciente: 
+Medico ID: 20
+Sala ID: 20
+Fecha: 2023-11-20
+Estado: Programada
+Motivo: Consulta geriatrica
+-----------------------------
+ID Cita: 21
+Especialidad: 
+Paciente: 
+Medico ID: 21
+Sala ID: 21
+Fecha: 2023-12-01
+Estado: Completada
+Motivo: Electrocardiograma
+-----------------------------
+ID Cita: 22
+Especialidad: 
+Paciente: 
+Medico ID: 22
+Sala ID: 22
+Fecha: 2023-12-02
+Estado: Programada
+Motivo: Vacunacion infantil
+-----------------------------
+ID Cita: 23
+Especialidad: 
+Paciente: 
+Medico ID: 23
+Sala ID: 23
+Fecha: 2023-12-03
+Estado: Completada
+Motivo: Dolor neurologico
+-----------------------------
+ID Cita: 24
+Especialidad: 
+Paciente: 
+Medico ID: 24
+Sala ID: 24
+Fecha: 2023-12-04
+Estado: Cancelada
+Motivo: Control prenatal
+-----------------------------
+ID Cita: 25
+Especialidad: 
+Paciente: 
+Medico ID: 25
+Sala ID: 25
+Fecha: 2023-12-05
+Estado: Programada
+Motivo: Lesion muscular
+-----------------------------
+ID Cita: 26
+Especialidad: 
+Paciente: 
+Medico ID: 26
+Sala ID: 26
+Fecha: 2023-12-06
+Estado: Completada
+Motivo: Examen dermatologico
+-----------------------------
+ID Cita: 27
+Especialidad: 
+Paciente: 
+Medico ID: 27
+Sala ID: 27
+Fecha: 2023-12-07
+Estado: Programada
+Motivo: Chequeo de vision
+-----------------------------
+ID Cita: 28
+Especialidad: 
+Paciente: 
+Medico ID: 28
+Sala ID: 28
+Fecha: 2023-12-08
+Estado: Completada
+Motivo: Problemas de garganta
+-----------------------------
+ID Cita: 29
+Especialidad: 
+Paciente: 
+Medico ID: 29
+Sala ID: 29
+Fecha: 2023-12-09
+Estado: Programada
+Motivo: Consulta urologica
+-----------------------------
+ID Cita: 30
+Especialidad: 
+Paciente: 
+Medico ID: 30
+Sala ID: 30
+Fecha: 2023-12-10
+Estado: Completada
+Motivo: Evaluacion mental
+-----------------------------
+ID Cita: 31
+Especialidad: 
+Paciente: 
+Medico ID: 31
+Sala ID: 31
+Fecha: 2023-12-11
+Estado: Cancelada
+Motivo: Seguimiento oncologico
+-----------------------------
+ID Cita: 32
+Especialidad: 
+Paciente: 
+Medico ID: 32
+Sala ID: 32
+Fecha: 2023-12-12
+Estado: Programada
+Motivo: Control hormonal
+-----------------------------
+ID Cita: 33
+Especialidad: 
+Paciente: 
+Medico ID: 33
+Sala ID: 33
+Fecha: 2023-12-13
+Estado: Completada
+Motivo: Dolor abdominal
+-----------------------------
+ID Cita: 34
+Especialidad: 
+Paciente: 
+Medico ID: 34
+Sala ID: 34
+Fecha: 2023-12-14
+Estado: Programada
+Motivo: Examen renal
+-----------------------------
+ID Cita: 35
+Especialidad: 
+Paciente: 
+Medico ID: 35
+Sala ID: 35
+Fecha: 2023-12-15
+Estado: Completada
+Motivo: Dolor reumatico
+-----------------------------
+ID Cita: 36
+Especialidad: 
+Paciente: 
+Medico ID: 36
+Sala ID: 36
+Fecha: 2023-12-16
+Estado: Cancelada
+Motivo: Analisis hematologico
+-----------------------------
+ID Cita: 37
+Especialidad: 
+Paciente: 
+Medico ID: 37
+Sala ID: 37
+Fecha: 2023-12-17
+Estado: Programada
+Motivo: Infeccion viral
+-----------------------------
+ID Cita: 38
+Especialidad: 
+Paciente: 
+Medico ID: 38
+Sala ID: 38
+Fecha: 2023-12-18
+Estado: Completada
+Motivo: Test de alergias
+-----------------------------
+ID Cita: 39
+Especialidad: 
+Paciente: 
+Medico ID: 39
+Sala ID: 39
+Fecha: 2023-12-19
+Estado: Programada
+Motivo: Control pulmonar
+-----------------------------
+ID Cita: 40
+Especialidad: 
+Paciente: 
+Medico ID: 40
+Sala ID: 40
+Fecha: 2023-12-20
+Estado: Completada
+Motivo: Chequeo de edad avanzada
+-----------------------------
+ID Cita: 41
+Especialidad: 
+Paciente: 
+Medico ID: 41
+Sala ID: 41
+Fecha: 2024-01-01
+Estado: Programada
+Motivo: Chequeo cardiaco
+-----------------------------
+ID Cita: 42
+Especialidad: 
+Paciente: 
+Medico ID: 42
+Sala ID: 42
+Fecha: 2024-01-02
+Estado: Completada
+Motivo: Control pediatrico
+-----------------------------
+ID Cita: 43
+Especialidad: 
+Paciente: 
+Medico ID: 43
+Sala ID: 43
+Fecha: 2024-01-03
+Estado: Cancelada
+Motivo: Dolor de cabeza
+-----------------------------
+ID Cita: 44
+Especialidad: 
+Paciente: 
+Medico ID: 44
+Sala ID: 44
+Fecha: 2024-01-04
+Estado: Programada
+Motivo: Consulta ginecologica
+-----------------------------
+ID Cita: 45
+Especialidad: 
+Paciente: 
+Medico ID: 45
+Sala ID: 45
+Fecha: 2024-01-05
+Estado: Completada
+Motivo: Lesion de tobillo
+-----------------------------
+ID Cita: 46
+Especialidad: 
+Paciente: 
+Medico ID: 46
+Sala ID: 46
+Fecha: 2024-01-06
+Estado: Programada
+Motivo: Examen de piel
+-----------------------------
+ID Cita: 47
+Especialidad: 
+Paciente: 
+Medico ID: 47
+Sala ID: 47
+Fecha: 2024-01-07
+Estado: Completada
+Motivo: Revision ocular
+-----------------------------
+ID Cita: 48
+Especialidad: 
+Paciente: 
+Medico ID: 48
+Sala ID: 48
+Fecha: 2024-01-08
+Estado: Programada
+Motivo: Problemas de oido
+-----------------------------
+ID Cita: 49
+Especialidad: 
+Paciente: 
+Medico ID: 49
+Sala ID: 49
+Fecha: 2024-01-09
+Estado: Completada
+Motivo: Chequeo urologico
+-----------------------------
+ID Cita: 50
+Especialidad: 
+Paciente: 
+Medico ID: 50
+Sala ID: 50
+Fecha: 2024-01-10
+Estado: Programada
+Motivo: Consulta psiquiatrica
+-----------------------------
+ID Cita: 51
+Especialidad: 
+Paciente: 
+Medico ID: 51
+Sala ID: 51
+Fecha: 2024-01-11
+Estado: Completada
+Motivo: Evaluacion oncologica
+-----------------------------
+ID Cita: 52
+Especialidad: 
+Paciente: 
+Medico ID: 52
+Sala ID: 52
+Fecha: 2024-01-12
+Estado: Programada
+Motivo: Control de diabetes
+-----------------------------
+ID Cita: 53
+Especialidad: 
+Paciente: 
+Medico ID: 53
+Sala ID: 53
+Fecha: 2024-01-13
+Estado: Cancelada
+Motivo: Problemas digestivos
+-----------------------------
+ID Cita: 54
+Especialidad: 
+Paciente: 
+Medico ID: 54
+Sala ID: 54
+Fecha: 2024-01-14
+Estado: Completada
+Motivo: Chequeo renal
+-----------------------------
+ID Cita: 55
+Especialidad: 
+Paciente: 
+Medico ID: 55
+Sala ID: 55
+Fecha: 2024-01-15
+Estado: Programada
+Motivo: Dolor articular
+-----------------------------
+ID Cita: 56
+Especialidad: 
+Paciente: 
+Medico ID: 56
+Sala ID: 56
+Fecha: 2024-01-16
+Estado: Completada
+Motivo: Analisis de sangre
+-----------------------------
+ID Cita: 57
+Especialidad: 
+Paciente: 
+Medico ID: 57
+Sala ID: 57
+Fecha: 2024-01-17
+Estado: Programada
+Motivo: Infeccion respiratoria
+-----------------------------
+ID Cita: 58
+Especialidad: 
+Paciente: 
+Medico ID: 58
+Sala ID: 58
+Fecha: 2024-01-18
+Estado: Completada
+Motivo: Evaluacion alergica
+-----------------------------
+ID Cita: 59
+Especialidad: 
+Paciente: 
+Medico ID: 59
+Sala ID: 59
+Fecha: 2024-01-19
+Estado: Programada
+Motivo: Problemas respiratorios
+-----------------------------
+ID Cita: 60
+Especialidad: 
+Paciente: 
+Medico ID: 60
+Sala ID: 60
+Fecha: 2024-01-20
+Estado: Completada
+Motivo: Consulta geriatrica
+-----------------------------
+ID Cita: 61
+Especialidad: 
+Paciente: 
+Medico ID: 61
+Sala ID: 61
+Fecha: 2024-02-01
+Estado: Programada
+Motivo: Electrocardiograma
+-----------------------------
+ID Cita: 62
+Especialidad: 
+Paciente: 
+Medico ID: 62
+Sala ID: 62
+Fecha: 2024-02-02
+Estado: Completada
+Motivo: Vacunacion infantil
+-----------------------------
+ID Cita: 63
+Especialidad: 
+Paciente: 
+Medico ID: 63
+Sala ID: 63
+Fecha: 2024-02-03
+Estado: Cancelada
+Motivo: Dolor neurologico
+-----------------------------
+ID Cita: 64
+Especialidad: 
+Paciente: 
+Medico ID: 64
+Sala ID: 64
+Fecha: 2024-02-04
+Estado: Programada
+Motivo: Control prenatal
+-----------------------------
+ID Cita: 65
+Especialidad: 
+Paciente: 
+Medico ID: 65
+Sala ID: 65
+Fecha: 2024-02-05
+Estado: Completada
+Motivo: Lesion muscular
+-----------------------------
+ID Cita: 66
+Especialidad: 
+Paciente: 
+Medico ID: 66
+Sala ID: 66
+Fecha: 2024-02-06
+Estado: Programada
+Motivo: Examen dermatologico
+-----------------------------
+ID Cita: 67
+Especialidad: 
+Paciente: 
+Medico ID: 67
+Sala ID: 67
+Fecha: 2024-02-07
+Estado: Completada
+Motivo: Chequeo de vision
+-----------------------------
+ID Cita: 68
+Especialidad: 
+Paciente: 
+Medico ID: 68
+Sala ID: 68
+Fecha: 2024-02-08
+Estado: Programada
+Motivo: Problemas de garganta
+-----------------------------
+ID Cita: 69
+Especialidad: 
+Paciente: 
+Medico ID: 69
+Sala ID: 69
+Fecha: 2024-02-09
+Estado: Completada
+Motivo: Consulta urologica
+-----------------------------
+ID Cita: 70
+Especialidad: 
+Paciente: 
+Medico ID: 70
+Sala ID: 70
+Fecha: 2024-02-10
+Estado: Programada
+Motivo: Evaluacion mental
+-----------------------------
+ID Cita: 71
+Especialidad: 
+Paciente: 
+Medico ID: 71
+Sala ID: 71
+Fecha: 2024-02-11
+Estado: Completada
+Motivo: Seguimiento oncologico
+-----------------------------
+ID Cita: 72
+Especialidad: 
+Paciente: 
+Medico ID: 72
+Sala ID: 72
+Fecha: 2024-02-12
+Estado: Programada
+Motivo: Control hormonal
+-----------------------------
+ID Cita: 73
+Especialidad: 
+Paciente: 
+Medico ID: 73
+Sala ID: 73
+Fecha: 2024-02-13
+Estado: Completada
+Motivo: Dolor abdominal
+-----------------------------
+ID Cita: 74
+Especialidad: 
+Paciente: 
+Medico ID: 74
+Sala ID: 74
+Fecha: 2024-02-14
+Estado: Programada
+Motivo: Examen renal
+-----------------------------
+ID Cita: 75
+Especialidad: 
+Paciente: 
+Medico ID: 75
+Sala ID: 75
+Fecha: 2024-02-15
+Estado: Completada
+Motivo: Dolor reumatico
+-----------------------------
+ID Cita: 76
+Especialidad: 
+Paciente: 
+Medico ID: 76
+Sala ID: 76
+Fecha: 2024-02-16
+Estado: Programada
+Motivo: Analisis hematologico
+-----------------------------
+ID Cita: 77
+Especialidad: 
+Paciente: 
+Medico ID: 77
+Sala ID: 77
+Fecha: 2024-02-17
+Estado: Completada
+Motivo: Infeccion viral
+-----------------------------
+ID Cita: 78
+Especialidad: 
+Paciente: 
+Medico ID: 78
+Sala ID: 78
+Fecha: 2024-02-18
+Estado: Programada
+Motivo: Test de alergias
+-----------------------------
+ID Cita: 79
+Especialidad: 
+Paciente: 
+Medico ID: 79
+Sala ID: 79
+Fecha: 2024-02-19
+Estado: Completada
+Motivo: Control pulmonar
+-----------------------------
+ID Cita: 80
+Especialidad: 
+Paciente: 
+Medico ID: 80
+Sala ID: 80
+Fecha: 2024-02-20
+Estado: Programada
+Motivo: Chequeo de edad avanzada
+-----------------------------
+ID Cita: 82
+Especialidad: 1
+Paciente: 
+Medico ID: 1
+Sala ID: 1
+Fecha: 2025-11-05
+Estado: Reservada
+Motivo: 
+-----------------------------
